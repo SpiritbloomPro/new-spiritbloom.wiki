@@ -4,7 +4,7 @@ Our backend is configured to handle simple markdown, which is pretty powerful on
 
 However Docusaurus allows us to use more powerful components in our pages if we want to add enhanced functionality. Some of these components come out of the box by Docusaurus and some are developed by us according to our needs on writing the guides.
 
-Below you will find some of them listed and an explanation on how to use them. If you find yourself very often using very complex combinations of components you might be better off cloning the repository and doing your writing on a code editor like VSCode and testing your changes on a local server, you can find a quick guide on how to set up this [here](/SpiritbloomPro/new-spiritbloom/wiki/Home).
+Below you will find some of them listed and an explanation on how to use them. If you find yourself very often using very complex combinations of components you might be better off cloning the repository and doing your writing on a code editor like VSCode and testing your changes on a local server, you can find a quick guide on how to set up this [here](/SpiritbloomPro/new-spiritbloom/wiki/Setting-Up-A-Local-Enviroment).
 
 # Components
 
