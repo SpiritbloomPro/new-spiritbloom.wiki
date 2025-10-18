@@ -31,3 +31,5 @@ From that point on contributing with translations should be fairly intuitive: ju
 # Contact
 
 The main way to reach us is on [the SpiritbloomPro discord](https://discord.spiritbloom.pro), but you can also open a Github issue with you have any code-related inquiry. If you want to reach a specific author you can check their socials on [the authors page of the site](https://new.spiritbloom.pro/blog/authors).
+
+We are always open to feedback, our goal is to keep improving and to teach people. Feel free to reach out to us for any reason or even just to say hi, we appreciate it a lot. If you think you can help SpiritbloomPro grow or improve in any way don't hesitate to contact us with your thoughts, we are excited to hear about them.
