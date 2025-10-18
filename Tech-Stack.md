@@ -1,7 +1,0 @@
-The new Spiritbloom.Pro is a pretty basic [Docusaurus](https://docusaurus.io/) website. We chose Docusaurus for how easy it is to write in, as the main focus of SpiritbloomPro is the content we tried to slim down the tech needed as much as possible in order to make quickly writing new pages and editing them as painless as possible. Docusaurus allow us to easily drop in completely new pages and have them seamlessly integrate into the everything that is already written.
-
-The site also includes a git-based headless CMS in the form of [Sveltia](https://github.com/sveltia/sveltia-cms). Sveltia gives us a simple WYSIWYG editor in our backend so less technically inclined authors can still create and edit pages with ease.
-
-The site is divided into four Docs modules for each of the specializations we cover and the general healing guide, and one blog module for our blog posts and opinion pieces. We also have some static pages for more presentational or informational things like our homepage and our contributing page that are developed as needed
-
-All the modules are configured in our Sveltia CMS so authors with access can easily create new files, write in them with markup or a wysiwyg editor and push them into our development branch easily and quickly.
