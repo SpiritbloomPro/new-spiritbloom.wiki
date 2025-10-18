@@ -42,5 +42,5 @@ We are happy to have you and want you up to speed on how everything works and re
 
 8. Go back to the [Spiritbloom admin page](https://new.spiritbloom.pro/admin/) and paste your token on the log-in window, you should now be able to access the Sveltia CMS and see all the SpiritbloomPro content.
 
-For an explanation on how using the CMS works, check [the CMS guide](). You can also enhance your posts with some embedded components native to Docusaurus and some custom built by us, you can see the most relevant ones listed [on our components list]().
+For an explanation on how using the CMS works, check [the CMS guide](/SpiritbloomPro/new-spiritbloom/wiki/CMS-Guide). You can also enhance your posts with some embedded components native to Docusaurus and some custom built by us, you can see the most relevant ones listed [on our components list](/SpiritbloomPro/new-spiritbloom/wiki/Components).
 
