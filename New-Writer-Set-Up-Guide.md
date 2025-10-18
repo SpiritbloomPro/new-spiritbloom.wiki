@@ -1,6 +1,4 @@
-# Welcome to the SpiritbloomPro team!
-
-We are happy to have you and want you up to speed on how everything works and ready to write as soon as possible. Here you will find all the steps you need to follow to access our backend.
+Welcome to the SpiritbloomPro team! We are happy to have you and want you up to speed on how everything works and ready to write as soon as possible. Here you will find all the steps you need to follow to access our backend.
 
 1. Before we start, make sure you already part of the [SpiritbloomPro organization on Github](https://github.com/SpiritbloomPro), otherwise you won't be able to finish these steps and access our writing tools.
 
