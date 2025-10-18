@@ -39,7 +39,7 @@ The configurations collection is special in that it doesn’t contain pages of t
 <img width="182" height="107" alt="image" src="https://github.com/user-attachments/assets/52c5e525-938a-400e-8b48-2a1b0bbd0078" />
 </p>
 
-You can use the button at the top right of the editor to swap between Markup and Code modes.
+You can use the button at the top right of the body editor to swap between Markup and Code modes. The body is the main content of a page, here is where most of the writing will take place and where all your content has to go.
 
 <p align="center">
 <img width="836" height="284" alt="image" src="https://github.com/user-attachments/assets/a5f82522-ae65-4d24-b520-aaa6e0b9b576" />
