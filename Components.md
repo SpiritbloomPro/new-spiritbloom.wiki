@@ -109,7 +109,32 @@ On the CMS, the line with the code simply won't show at all in the preview.
 
 ## Youtube Videos
 
-**UNDER CONSTRUCTION**
+Including a Youtube video involves writing this block on your content:
+
+```jsx
+<Youtube url="https://youtu.be/CO-DE" />
+```
+
+And on the page it will show like this:
+
+<p align="center">
+<img width="675" height="381" alt="image" src="https://github.com/user-attachments/assets/babbc967-ac3b-494c-8c5d-406ff82e0870" />
+</p>
+
+You can also add the optional parameters `width` and `height` if you want a specific size of video in this way:
+
+```jsx
+<Youtube url="https://youtu.be/CO-DE" width={800} height={500} />
+```
+
+Examples that are parsed correctly:
+- `https://youtu.be/tXaj-fNuyRA`
+- `https://www.youtube.com/watch?v=tXaj-fNuyRA`
+- `https://www.youtube.com/embed/tXaj-fNuyRA`
+- `https://youtube.com/shorts/tXaj-fNuyRA`
+- Any URL where the last path segment is the video id
+
+On the content management window the code won't show at all
 
 ## Wowhead Talent Calculators
 
