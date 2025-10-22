@@ -8,9 +8,7 @@ Below you will find some of them listed and an explanation on how to use them. I
 
 # Components
 
-## Native Docusaurus Components
-
-### Tabs
+## Tabs
 
 You can very quickly implement content hidden behind tabs with code like this:
 
@@ -44,7 +42,7 @@ On our content management system, the items you write inside the tabs will simpl
 
 For the full documentation on tabs you can check [the Docusaurus page on the implementation](https://docusaurus.io/docs/markdown-features/tabs)
 
-### Admonitions
+## Admonitions
 
 Admonitions are small sections of colored and highlighted content meant to draw the reader's attention to a specific point, they look like this:
 
@@ -82,9 +80,7 @@ On our content system, the admonition will simply look like the literal text you
 <img width="195" height="97" alt="image" src="https://github.com/user-attachments/assets/53420c82-ed86-43e0-bb06-3c491bd956ee" />
 </p>
 
-## SpiritbloomPro Custom Components
-
-### Video Clips
+## Video Clips
 
 On the spirit of the original SpiritbloomPro, inserting short video clips in the middle of your pages is very easy. The code looks like this:
 
@@ -111,10 +107,42 @@ The url you use to link to the video has to be a direct link to the video file. 
 
 On the CMS, the line with the code simply won't show at all in the preview.
 
-### Youtube Videos
+## Youtube Videos
 
 **UNDER CONSTRUCTION**
 
-### Wowhead Talent Calculators
+## Wowhead Talent Calculators
 
-**UNDER CONSTRUCTION**
+You can quickly embed a Wowhead talent panel by using this syntax on your markdown:
+
+```
+(Spec/Hero/String)
+```
+
+The Spec and Hero fields are a predefined list, and the String is the talent string as it shows on the url of the wowhead panels page. For a working example look at:
+
+```
+(Evoker/Flameshaper/DAQEEJFAUYJgUQVlERQBUOVVVQEWCFVAQiQUBBEFVVUBE)
+```
+
+These are the available values for the first two inputs:
+
+| Spec    | Returns             |
+|---------|---------------------|
+| Evoker  | evoker/preservation |
+| Paladin | paladin/holy        |
+| Shaman  | shaman/restoration  |
+| Priest  | priest/holy         |
+
+| Hero         | Returns           |
+|--------------|-------------------|
+| Flameshaper  | flameshaper       |
+| Chronowarden | chronowarden      |
+| Herald       | herald-of-the-sun |
+| Lightsmith   | lightsmith        |
+| Farseer      | farseer           |
+| Totemic      | totemic           |
+| Oracle       | oracle            |
+| Archon       | archon            |
+
+On the preview of the content management system, you will simply see the text inside the parenthesis.
