@@ -119,7 +119,7 @@ You can quickly embed a Wowhead talent panel by using this syntax on your markdo
 (Spec/Hero/String)
 ```
 
-The Spec and Hero fields are a predefined list, and the String is the talent string as it shows on the url of the wowhead panels page. For a working example look at:
+The Spec and Hero fields are a predefined list, and the String is the talent string as it shows on the url of the wowhead talents page. For a working example look at:
 
 ```
 (Evoker/Flameshaper/DAQEEJFAUYJgUQVlERQBUOVVVQEWCFVAQiQUBBEFVVUBE)
